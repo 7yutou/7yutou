@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的照片日记</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>我的照片日记</h1>
+    <p class="subtitle">一些光影，一些碎片</p >
+  </header>
+
+  <main id="diary-list">
+    <!-- 日记卡片：复制这一段改内容即可 -->
+    <article class="diary-card">
+      <div class="photo-wrap">
+        < img src="photos/1.jpg" alt="日记照片" loading="lazy">
+      </div>
+      <div class="diary-text">
+        <time>2026.12.16</time>
+        <p>今天的光很好，窗户把影子切成两半。</p >
+      </div>
+    </article>
+
+    <article class="diary-card">
+      <div class="photo-wrap">
+        < img src="photos/2.jpg" alt="日记照片" loading="lazy">
+      </div>
+      <div class="diary-text">
+        <time>2026.12.15</time>
+        <p>路过一家旧书店，门口的风铃响了一下。</p >
+      </div>
+    </article>
+  </main>
+
+  <!-- 评论区：Giscus 配置见下方说明 -->
+  <section class="comments-section">
+    <h2>留言</h2>
+    <div class="giscus"></div>
+  </section>
+
+  <script src="script.js"></script>
+  <script src="https://giscus.app/client.js"
+          data-repo="你的GitHub用户名/你的仓库名"
+          data-repo-id="你的repo-id"
+          data-category="General"
+          data-category-id="你的category-id"
+          data-mapping="pathname"
+          data-strict="0"
+          data-reactions-enabled="1"
+          data-emit-metadata="0"
+          data-input-position="top"
+          data-theme="preferred_color_scheme"
+          data-lang="zh-CN"
+          crossorigin="anonymous"
+          async>
+  </script>
+</body>
+</html>

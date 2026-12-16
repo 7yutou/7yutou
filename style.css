@@ -1,0 +1,95 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: #faf9f7;
+  color: #2c2c2c;
+  line-height: 1.7;
+  padding: 2rem 1rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.subtitle {
+  color: #888;
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+}
+
+#diary-list {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.diary-card {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+
+.diary-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.photo-wrap {
+  overflow: hidden;
+  border-radius: 12px;
+  background: #eee;
+}
+
+.photo-wrap img {
+  width: 100%;
+  display: block;
+  transition: transform 0.6s ease-in-out;
+}
+
+.photo-wrap:hover img {
+  transform: scale(1.03);
+}
+
+.diary-text {
+  margin-top: 0.8rem;
+  padding: 0 0.2rem;
+}
+
+.diary-text time {
+  font-size: 0.8rem;
+  color: #aaa;
+  letter-spacing: 0.05em;
+}
+
+.diary-text p {
+  margin-top: 0.3rem;
+  font-size: 1rem;
+}
+
+.comments-section {
+  max-width: 680px;
+  margin: 4rem auto 2rem;
+}
+
+.comments-section h2 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  color: #666;
+}
+
+/* 尊重用户的减少动态效果偏好 */
+@media (prefers-reduced-motion: reduce) {
+  .diary-card { transition: opacity 0.3s; transform: none; }
+  .photo-wrap img { transition: none; }
+}
